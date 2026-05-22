@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <title>Youzaenk Autogarage</title>
+
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body{
+            background-color: #f5f5f5;
+        }
+
+        nav{
+            background-color: black;
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 10%;
+        }
+
+        nav ul{
+            display: flex;
+            gap: 20px;
+            list-style: none;
+        }
+
+        nav a{
+            color: white;
+            text-decoration: none;
+        }
+
+        .hero{
+            min-height: 90vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 50px;
+            padding: 50px 10%;
+            flex-wrap: wrap;
+        }
+
+        .hero-text{
+            flex: 1;
+        }
+
+        .hero-text h1{
+            font-size: 50px;
+            margin-bottom: 20px;
+        }
+
+        .hero-text p{
+            font-size: 18px;
+            margin-bottom: 20px;
+            line-height: 1.6;
+        }
+
+        .hero-text button{
+            padding: 15px 30px;
+            border: none;
+            background-color: red;
+            color: white;
+            font-size: 16px;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .hero-text button:hover{
+            background-color: darkred;
+        }
+
+        .hero-image{
+            flex: 1;
+            text-align: center;
+        }
+
+        .hero-image img{
+            width: 100%;
+            max-width: 500px;
+        }
+
+        .fitur{
+            padding: 60px 10%;
+            background-color: white;
+            text-align: center;
+        }
+
+        .fitur h2{
+            margin-bottom: 40px;
+            font-size: 35px;
+        }
+
+        .card-container{
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .card{
+            background-color: #f0f0f0;
+            width: 250px;
+            padding: 30px;
+            border-radius: 15px;
+            transition: 0.3s;
+        }
+
+        .card:hover{
+            transform: translateY(-10px);
+        }
+
+        .card h3{
+            margin-bottom: 15px;
+        }
+
+        footer{
+            background-color: black;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        @media screen and (max-width: 768px){
+
+            .hero{
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .hero-text h1{
+                font-size: 35px;
+            }
+
+        }
+    .collapsible {
+  background-color: #777;
+  color: white;
+  cursor: pointer;
+  padding: 18px;
+  width: 100%;
+  border: none;
+  text-align: left;
+  outline: none;
+  font-size: 15px;
+}
+
+.active, .collapsible:hover {
+  background-color: #555;
+}
+
+.content {
+  padding: 0 18px;
+  display: none;
+  overflow: hidden;
+  background-color: #f1f1f1;
+}
+    </style>
+</head>
+<body>
+
+    <nav>
+        <h2>Youzaenk Autogarage</h2>
+
+        <ul>
+            <li><a href="">Home</a></li>
+            <li><a href="">Produk</a></li>
+            <li><a href="">Fitur</a></li>
+            <li><a href="">Kontak</a></li>
+        </ul>
+    </nav>
+
+    <section class="hero">
+
+        <div class="hero-text">
+            <h1>Selamat Datang di Youzaenk Autogarage</h1>
+
+            <p>
+                Youzaenk Autogarage menyediakan mobil dengan desain modern, mesin sehat,
+                dan teknologi terbaru untuk pengalaman berkendara terbaik
+            </p>
+            <a href="https://google.com"
+            >
+            <button onclick="pesanMobil()">
+                Pesan Sekarang
+            </button>
+        </a>
+        </div>
+
+        <div class="hero-image">
+            <img src="c300.jpg" alt="mobil">
+        </div>
+
+    </section>
+
+    <section class="fitur">
+
+        <h2>Keuntungan Membeli Mobil Dikami</h2>
+
+        <div class="card-container">
+
+            <div class="card">
+                <h3>Bebas laka</h3>
+                <p>Body dan mesin mobil mulus dan terawat</p>
+            </div>
+
+            <div class="card">
+                <h3>Desain mewah</h3>
+                <p>Tampilan elegan dan tampan untuk semua orang</p>
+            </div>
+
+            <div class="card">
+                <h3>Harga jual stabil</h3>
+                <p>Harga yang tertera merupakan harga yang banyak di pasang di pasaran</p>
+            </div>
+
+        </div>
+
+<button class="collapsible">Tentang Kami</button>
+<div class="content">
+    <p>Pusat mobil berkualitas dan terpercaya sejak 2023.
+        Kualitas Terjamin: Unit lulus inspeksi.
+        Proses Mudah: Bantu urus cash, kredit, & tukar tambah.
+        Aman & Transparan: Surat lengkap, tanpa biaya tersembunyi.</p>
+</div>
+<button class="collapsible">Tentang Youzaenk Autogarage</button>
+<div class="content">
+    <ul class="list-menu">
+        <p>Hubungi Kami</p>
+        <p>Pusat Bantuan</p>
+        <p>Pebijakan Privasi</p>
+
+</div>
+
+    <script>
+        var coll = document.getElementsByClassName("collapsible");
+        var i;
+
+        for (i = 0; i < coll.length; i++) {
+            coll[i].addEventListener("click", function() {
+                this.classList.toggle("active");
+                var content = this.nextElementSibling;
+                if (content.style.display === "block") {
+                    content.style.display = "none";
+                } else {
+                    content.style.display = "block";
+                }
+            });
+}
+    </script>
+    </section>
+
+    <footer>
+        <p>2026 Youzaenk Autogarage. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
